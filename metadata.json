@@ -1,0 +1,6 @@
+{
+  "name": "Linkway",
+  "description": "Link your WhatsApp bot using an 8-character pairing code with a step-by-step phone guide and overview of bot features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
